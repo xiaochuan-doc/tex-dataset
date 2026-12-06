@@ -1,0 +1,15 @@
+[project]
+name = "tex-dataset"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "2239559319", email = "w2239559319@outlook.com" }
+]
+requires-python = ">=3.12,<=3.13"
+dependencies = [
+    "huggingface-hub>=2.6.0",
+    "pyarrow>=26.0.1",
+    "pylatexenc>=2.11",
+    "tqdm>=4.70.1",
+]
